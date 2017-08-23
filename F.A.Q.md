@@ -24,6 +24,10 @@ En aucun cas, c'est un outil pour suivre son travail, non pas pour que ce travai
 
 Pas spécialement, On a pensé qu'il serait intéressant de faire un taux de cohérence entre les votes de l'AN et ceux du bot mais ce n'est qu'une idée.
 
+> _Le nom du bot a-t'il quelque chose à voir avec le bot pour les résultats des législatives de [20minutes](https://twitter.com/20Minutes) ?_
+
+Alors pas du tout, je me suis rendu compte après coup en ayant fini le projet au moment de changer le @ du compte du bot que ce bot existait. Mais les deux ayant des fonctionnalités bien distinctes et le bot de 20minutes n'ayant plus de résultats à annoncer je pense que j'ai la permission d'utiliser ce nom.
+
 
 > _Comment proposer une fonctionnalité ?_
 
