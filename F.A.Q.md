@@ -32,3 +32,6 @@ Alors pas du tout, je me suis rendu compte après coup en ayant fini le projet a
 > _Comment proposer une fonctionnalité ?_
 
 Le plus simple est de me tweet (@Equinoxbig)
+
+
+### Voir aussi le [topic reddit](https://www.reddit.com/r/france/comments/6zud7a/legibot_bot_postant_les_votes_de_lassembl%C3%A9e/)
